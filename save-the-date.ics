@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Natalie and Marc//Save the date//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:natalie-marc-wedding-20280610@save-the-date
+DTSTAMP:20261213T120000Z
+DTSTART;VALUE=DATE:20280609
+DTEND;VALUE=DATE:20280612
+SUMMARY:Natalie & Marc's wedding weekend
+LOCATION:Tenuta Riseccoli\, Greve in Chianti\, Tuscany\, Italy
+DESCRIPTION:Fri 9 June: welcome party. Sat 10 June: wedding. Formal invitation to follow.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
