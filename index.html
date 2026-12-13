@@ -4,59 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Natalie & Marc save the date</title>
-<meta name="claude:search" content="A wedding save-the-date page for Natalie and Marc, set in the Chianti hills of Tuscany over the weekend of 9 to 11 June 2028. Guests see the date and venue, open the location on a map and add the weekend to Apple, Google or Outlook calendars. It opens on a photo of cypress-lined Tuscan hills above a deep wine-red card.">
+<meta name="claude:search" content="A wedding save-the-date page for Natalie and Marc in the Chianti hills of Tuscany, over the weekend of 9 to 11 June 2028. Guests see the dates and venue, open the location on a map and add the weekend to Apple, Google or Outlook calendars. It looks like a watercolour stationery card: a softly washed photo of cypress-lined hills fading into white paper, with script names in olive and sage.">
 <meta property="og:title" content="Natalie & Marc: save the date">
 <meta property="og:description" content="Wedding weekend 9–11 June 2028 · Tenuta Riseccoli, Greve in Chianti, Tuscany">
-<meta name="theme-color" content="#6b1d2c">
+<meta property="og:image" content="https://images.unsplash.com/photo-1759955392586-3ab03e4285ef?w=1200&h=630&q=80&auto=format&fit=crop">
+<meta name="theme-color" content="#fbf9f4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--wine:light-dark(#6b1d2c,#4a1220);--ink:#fff;--sky1:light-dark(#f6c89a,#2a2140);--sky2:light-dark(#f9e7cf,#6b4a5e);--sun:light-dark(#fff3dc,#f3d7a6);--h1:light-dark(#b9c48f,#4c5a3e);--h2:light-dark(#8fa06a,#3a4730);--h3:light-dark(#62744a,#2a3524);--cy:light-dark(#2f4229,#172115);--wall:light-dark(#f1dcc0,#b99c84);--roof:light-dark(#b8613f,#7a3d29);--bg:light-dark(#6b1d2c,#4a1220)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--paper:#fbf9f4;--ink:#3f4a34;--sage:#7d8f69;--terra:#b9735a;--wash:#dfe6d3}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.55 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;min-height:100dvh;display:flex;flex-direction:column}
-.art{position:relative;height:clamp(300px,48dvh,520px);background:linear-gradient(var(--sky1),var(--sky2));overflow:hidden}
-.art{background:linear-gradient(transparent 70%,var(--bg)),url("https://images.unsplash.com/photo-1759955392586-3ab03e4285ef?w=1600&q=80&auto=format&fit=crop") center/cover,linear-gradient(var(--sky1),var(--h2))}
-.credit{position:absolute;right:10px;bottom:8px;font-size:13px;color:#fff;opacity:.8;text-decoration:none}
-.card{flex:1;padding:clamp(28px,5vw,56px) max(6vw,20px,env(safe-area-inset-left,0px)) calc(clamp(28px,5vw,56px) + env(safe-area-inset-bottom,0px));text-align:center;max-width:640px;margin:0 auto;width:100%}
-.kick{margin:0 0 6px;font-size:15px;letter-spacing:.02em;opacity:.85}
-h1{font:400 clamp(40px,11vw,64px)/1.05 Italiana,Didot,"Times New Roman",serif;margin:0 0 18px}
-h1 span{display:block;font-size:.55em;margin:4px 0}
-.date{font:400 clamp(26px,7vw,36px)/1.15 Italiana,Didot,serif;margin:0}
-.days{list-style:none;padding:0;margin:10px 0 22px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px}.days b{font-weight:500;margin-right:6px}
-.place{margin:0 0 6px;font-size:18px}
+html,body{margin:0;background:var(--paper)}
+body{color:var(--ink);font:18px/1.5 "Cormorant Garamond",Garamond,Georgia,serif;overflow-x:clip;min-height:100dvh}
+.card{max-width:560px;margin:0 auto;padding:0 0 calc(40px + env(safe-area-inset-bottom,0px));text-align:center;position:relative}
+.art{position:relative;height:clamp(280px,46dvh,440px);margin:0 auto}
+.art .ph{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1759955392586-3ab03e4285ef?w=1400&q=80&auto=format&fit=crop") center/cover,linear-gradient(#f3e3c9,#c9d3b3);filter:saturate(.75) contrast(.92) brightness(1.06) sepia(.12);-webkit-mask:radial-gradient(ellipse 62% 58% at 50% 46%,#000 55%,transparent 100%);mask:radial-gradient(ellipse 62% 58% at 50% 46%,#000 55%,transparent 100%)}
+.art svg{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:multiply;pointer-events:none}
+.credit{position:absolute;right:16px;bottom:0;font:italic 13px "Cormorant Garamond",serif;color:var(--sage);text-decoration:none}
+.txt{padding:4px max(6vw,20px)}
+.kick{margin:6px 0 0;font-size:19px;font-style:italic;color:var(--sage)}
+h1{font:400 clamp(52px,15vw,84px)/1.05 "Pinyon Script",cursive;margin:6px 0 14px;color:var(--ink)}
+h1 span{display:block;font-size:.5em;color:var(--terra);margin:-2px 0}
+.date{font-size:clamp(28px,7.5vw,36px);font-weight:500;letter-spacing:.02em;margin:0}
+.days{list-style:none;padding:0;margin:8px 0 18px;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 22px;color:var(--sage);font-size:18px}
+.days b{font-weight:500;color:var(--ink);margin-right:6px}
+.place{margin:0;font-size:20px}
 a{color:inherit}
-.map{display:inline-block;padding:10px 4px;font-weight:500;text-underline-offset:4px}
-hr{border:0;border-top:1px solid rgba(255,255,255,.3);width:64px;margin:26px auto}
-.cal{display:grid;gap:10px;max-width:360px;margin:14px auto 0}
-.btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:0 18px;border-radius:999px;font:500 16px Jost,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.6)}
-.btn.main{background:#fff;color:#6b1d2c;border-color:#fff}
-.btn:focus-visible{outline:3px solid #f6c89a;outline-offset:3px}
-.note{margin:28px 0 0;font-size:15px;opacity:.85}
+.map{display:inline-block;padding:10px 4px;font-style:italic;color:var(--terra);text-underline-offset:4px}
+.leaf{display:block;margin:20px auto 14px;width:110px;height:24px}
+.cal{display:grid;gap:10px;max-width:340px;margin:12px auto 0}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:0 18px;border-radius:999px;font:500 18px "Cormorant Garamond",serif;text-decoration:none;border:1px solid var(--sage);color:var(--ink);background:#fff}
+.btn.main{background:var(--sage);color:#fff;border-color:var(--sage)}
+.btn:focus-visible,.map:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.note{margin:26px 0 0;font-style:italic;color:var(--sage)}
 </style>
 </head>
 <body>
-<div class="art" role="img" aria-label="Rolling Tuscan hills with cypress trees"><a class="credit" href="https://unsplash.com/photos/rolling-hills-with-cypress-trees-and-distant-mountains-YKy_8fCvfsE" target="_blank" rel="noopener">Photo: Paolo Casirati, Unsplash</a></div>
 <main class="card">
+<div class="art" role="img" aria-label="Rolling Tuscan hills with cypress trees, softened like a watercolour">
+<div class="ph"></div>
+<svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+<defs><filter id="w" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="22"/><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+<g filter="url(#w)" opacity=".35">
+<ellipse cx="80" cy="70" rx="90" ry="50" fill="#f2d3b4"/>
+<ellipse cx="330" cy="60" rx="80" ry="45" fill="#f5e1c2"/>
+<ellipse cx="320" cy="250" rx="110" ry="40" fill="#c7d4b0"/>
+<ellipse cx="70" cy="250" rx="100" ry="38" fill="#d8e0c6"/>
+</g>
+</svg>
+<a class="credit" href="https://unsplash.com/photos/rolling-hills-with-cypress-trees-and-distant-mountains-YKy_8fCvfsE" target="_blank" rel="noopener">Photo: Paolo Casirati, Unsplash</a>
+</div>
+<div class="txt">
 <p class="kick">Save the date</p>
 <h1>Natalie<span>&amp;</span>Marc</h1>
 <p class="date">9–11 June 2028</p>
 <ul class="days">
-<li><b>Friday 9</b> Welcome party</li>
-<li><b>Saturday 10</b> Wedding</li>
+<li><b>Friday 9</b>Welcome party</li>
+<li><b>Saturday 10</b>Wedding</li>
 </ul>
 <p class="place">Tenuta Riseccoli<br>Greve in Chianti, Tuscany, Italy</p>
 <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Tenuta+Riseccoli+Greve+in+Chianti" target="_blank" rel="noopener">Open in Maps</a>
-<hr>
+<svg class="leaf" viewBox="0 0 110 24" aria-hidden="true"><path d="M4 12 H106" stroke="#7d8f69" stroke-width="1"/><g fill="#7d8f69"><path d="M55 12c-6-7-14-8-18-6 4 4 11 6 18 6Z"/><path d="M55 12c6-7 14-8 18-6-4 4-11 6-18 6Z"/><path d="M55 12c-6 7-14 8-18 6 4-4 11-6 18-6Z" opacity=".6"/><path d="M55 12c6 7 14 8 18 6-4-4-11-6-18-6Z" opacity=".6"/></g></svg>
 <p class="kick">Add it to your calendar</p>
 <div class="cal">
 <a class="btn main" id="ics" href="save-the-date.ics">Apple / iPhone calendar</a>
 <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Natalie+%26+Marc%27s+wedding+weekend&amp;dates=20280609/20280612&amp;details=Fri+9+June%3A+welcome+party.+Sat+10+June%3A+wedding.+Formal+invitation+to+follow.&amp;location=Tenuta+Riseccoli%2C+Greve+in+Chianti%2C+Italy" target="_blank" rel="noopener">Google Calendar</a>
 <a class="btn" href="https://outlook.live.com/calendar/0/deeplink/compose?subject=Natalie+%26+Marc%27s+wedding+weekend&amp;startdt=2028-06-09&amp;enddt=2028-06-12&amp;allday=true&amp;body=Fri+9+June%3A+welcome+party.+Sat+10+June%3A+wedding.+Formal+invitation+to+follow.&amp;location=Tenuta+Riseccoli%2C+Greve+in+Chianti%2C+Italy" target="_blank" rel="noopener">Outlook</a>
 </div>
-<p class="note">Formal invitation to follow.</p>
+<p class="note">Formal invitation to follow</p>
+</div>
 </main>
 </body>
 </html>
